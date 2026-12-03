@@ -1,0 +1,738 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Volunteer With Us | InAmigos Foundation</title>
+
+    <!-- Bootstrap -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Inter", sans-serif;
+        background: #f0ede7;
+        color: #202b27;
+      }
+
+      /* NAVBAR */
+
+      .navbar {
+        background: white;
+        padding: 17px 0;
+        border-bottom: 1px solid #e5e2dc;
+      }
+
+      .brand {
+        font-size: 26px;
+        font-weight: 800;
+        color: #285b45;
+        text-decoration: none;
+      }
+
+      .brand span {
+        display: block;
+        font-size: 10px;
+        letter-spacing: 4px;
+      }
+
+      .nav-link {
+        color: #263d32;
+        font-size: 14px;
+        font-weight: 500;
+        margin: 0 9px;
+      }
+
+      .nav-link:hover {
+        color: #285b45;
+      }
+
+      .support-btn {
+        background: #285b45;
+        color: white;
+        padding: 12px 20px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-size: 13px;
+        font-weight: 600;
+      }
+
+      .support-btn:hover {
+        background: #1c4432;
+        color: white;
+      }
+
+      /* HERO */
+
+      .hero {
+        padding: 65px 0 35px;
+      }
+
+      .hero-label {
+        color: #285b45;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: 1px;
+        margin-bottom: 15px;
+      }
+
+      .hero h1 {
+        font-size: clamp(30px, 4vw, 42px);
+        font-weight: 800;
+        margin-bottom: 15px;
+      }
+
+      .hero p {
+        color: #64766e;
+        font-size: 16px;
+        line-height: 1.8;
+        max-width: 700px;
+      }
+
+      /* VOLUNTEER SECTION */
+
+      .volunteer-section {
+        padding: 35px 0 80px;
+      }
+
+      .volunteer-card {
+        background: white;
+        border-radius: 15px;
+        padding: 40px;
+        border: 1px solid #dedbd4;
+        box-shadow: 0 8px 30px rgba(40, 91, 69, 0.06);
+      }
+
+      /* LEFT CONTENT */
+
+      .section-label {
+        color: #285b45;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 1.5px;
+        margin-bottom: 13px;
+      }
+
+      .form-heading {
+        font-size: 29px;
+        font-weight: 800;
+        margin-bottom: 12px;
+        color: #202b27;
+      }
+
+      .form-description {
+        color: #718078;
+        font-size: 14px;
+        line-height: 1.8;
+        margin-bottom: 25px;
+      }
+
+      /* BENEFITS */
+
+      .benefit-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 19px;
+        color: #52645a;
+        font-size: 14px;
+      }
+
+      .benefit-icon {
+        height: 37px;
+        width: 37px;
+        min-width: 37px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background: #e8f0ea;
+        color: #285b45;
+        border-radius: 8px;
+        font-size: 17px;
+      }
+
+      .volunteer-image {
+        width: 100%;
+        height: 220px;
+        object-fit: cover;
+        border-radius: 10px;
+        margin-top: 20px;
+      }
+
+      /* FORM */
+
+      .form-container {
+        background: #ffffff;
+        border: 1px solid #e2e0d9;
+        border-radius: 12px;
+        padding: 30px;
+      }
+
+      .form-container h3 {
+        font-size: 22px;
+        font-weight: 700;
+        margin-bottom: 8px;
+      }
+
+      .form-subtitle {
+        font-size: 13px;
+        color: #718078;
+        margin-bottom: 25px;
+      }
+
+      .form-label {
+        display: block;
+        font-size: 13px;
+        font-weight: 600;
+        color: #263d32;
+        margin-bottom: 8px;
+      }
+
+      .required {
+        color: #b43c35;
+      }
+
+      /* INPUT FIELDS */
+
+      .form-control,
+      .form-select {
+        background-color: #f7f6f2;
+        border: 1.5px solid #8a948d;
+        border-radius: 7px;
+        min-height: 48px;
+        padding: 12px 14px;
+        font-size: 13px;
+        color: #263d32;
+        transition: all 0.2s ease;
+      }
+
+      .form-control::placeholder {
+        color: #68766f;
+        opacity: 1;
+      }
+
+      .form-select {
+        color: #68766f;
+        cursor: pointer;
+      }
+
+      .form-select:valid {
+        color: #263d32;
+      }
+
+      .form-control:hover,
+      .form-select:hover {
+        border-color: #285b45;
+      }
+
+      .form-control:focus,
+      .form-select:focus {
+        background-color: #ffffff;
+        border: 2px solid #285b45;
+        box-shadow: 0 0 0 3px rgba(40, 91, 69, 0.15);
+        outline: none;
+      }
+
+      textarea.form-control {
+        min-height: 115px;
+        resize: vertical;
+      }
+
+      .field-hint {
+        font-size: 11px;
+        color: #68766f;
+        margin-top: 6px;
+      }
+
+      .form-group {
+        margin-bottom: 19px;
+      }
+
+      /* SUBMIT BUTTON */
+
+      .submit-btn {
+        background: #285b45;
+        color: white;
+        width: 100%;
+        padding: 15px;
+        border: none;
+        border-radius: 7px;
+        font-size: 14px;
+        font-weight: 700;
+        transition: 0.3s;
+        cursor: pointer;
+      }
+
+      .submit-btn:hover {
+        background: #1c4432;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 15px rgba(40, 91, 69, 0.18);
+      }
+
+      .privacy-note {
+        color: #718078;
+        font-size: 11px;
+        text-align: center;
+        margin-top: 15px;
+      }
+
+      /* FOOTER */
+
+      footer {
+        background: #285b45;
+        color: white;
+        padding: 35px 0;
+        font-size: 13px;
+      }
+
+      footer h5 {
+        font-weight: 700;
+        margin-bottom: 12px;
+      }
+
+      footer p {
+        color: #e1e9e3;
+        line-height: 1.8;
+      }
+
+      footer a {
+        color: #e1e9e3;
+        text-decoration: none;
+      }
+
+      footer a:hover {
+        color: white;
+        text-decoration: underline;
+      }
+
+      .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+        margin-top: 25px;
+        padding-top: 20px;
+        text-align: center;
+        color: #d9e4dc;
+      }
+
+      /* RESPONSIVE */
+
+      @media (max-width: 768px) {
+        .hero {
+          padding: 40px 0 20px;
+        }
+
+        .volunteer-card {
+          padding: 22px;
+        }
+
+        .form-container {
+          padding: 22px;
+        }
+
+        .form-heading {
+          font-size: 25px;
+        }
+      }
+
+      @media (max-width: 480px) {
+        .form-container {
+          padding: 18px;
+        }
+
+        .volunteer-card {
+          padding: 16px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a href="#" class="brand">
+          InAmigos
+          <span>FOUNDATION</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center">
+            <li class="nav-item">
+              <a class="nav-link" href="/">Home</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">About Us</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Our Work</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Get Involved</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#">Contact Us</a>
+            </li>
+
+            <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+              <a href="#" class="support-btn">
+                Support a Cause
+                <i class="bi bi-heart"></i>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+
+    <section class="hero">
+      <div class="container">
+        <div class="hero-label">
+          <i class="bi bi-people-fill"></i>
+          GET INVOLVED
+        </div>
+
+        <h1>Volunteer with InAmigos Foundation</h1>
+
+        <p>
+          Behind every programme are people who give their time, skills and
+          support. Join us and become a part of a community working towards
+          meaningful change.
+        </p>
+      </div>
+    </section>
+
+    <!-- VOLUNTEER FORM SECTION -->
+
+    <section class="volunteer-section">
+      <div class="container">
+        <div class="volunteer-card">
+          <div class="row g-5 align-items-center">
+            <!-- LEFT SIDE -->
+
+            <div class="col-lg-5">
+              <div class="section-label">MAKE A DIFFERENCE</div>
+
+              <h2 class="form-heading">
+                Step in, stand out, and create impact
+              </h2>
+
+              <p class="form-description">
+                Tell us a bit about yourself and where you'd like to help. Our
+                HR team reaches out to every applicant personally.
+              </p>
+
+              <div class="benefit-item">
+                <div class="benefit-icon">
+                  <i class="bi bi-check-circle"></i>
+                </div>
+
+                <span> No experience required — just willingness </span>
+              </div>
+
+              <div class="benefit-item">
+                <div class="benefit-icon">
+                  <i class="bi bi-laptop"></i>
+                </div>
+
+                <span> Remote and on-ground roles available </span>
+              </div>
+
+              <div class="benefit-item">
+                <div class="benefit-icon">
+                  <i class="bi bi-award"></i>
+                </div>
+
+                <span> Certificate of appreciation for every volunteer </span>
+              </div>
+
+              <img
+                src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=900"
+                alt="Volunteers working together"
+                class="volunteer-image"
+              />
+            </div>
+
+            <!-- RIGHT SIDE FORM -->
+
+            <div class="col-lg-7">
+              <div class="form-container">
+                <h3>Become a Volunteer</h3>
+
+                <p class="form-subtitle">
+                  Fill in your details and our team will get in touch with you.
+                </p>
+
+                <form id="volunteerForm">
+                  <!-- NAME -->
+
+                  <div class="form-group">
+                    <label for="fullname" class="form-label">
+                      Full Name <span class="required">*</span>
+                    </label>
+
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="fullname"
+                      name="fullname"
+                      placeholder="Enter your full name"
+                      autocomplete="name"
+                      required
+                    />
+
+                    <div class="field-hint">
+                      Enter your name as you would like it on your certificate.
+                    </div>
+                  </div>
+
+                  <!-- PHONE -->
+
+                  <div class="form-group">
+                    <label for="phone" class="form-label">
+                      Phone Number <span class="required">*</span>
+                    </label>
+
+                    <input
+                      type="tel"
+                      class="form-control"
+                      id="phone"
+                      name="phone"
+                      placeholder="e.g. 9876543210"
+                      autocomplete="tel"
+                      pattern="[0-9]{10}"
+                      maxlength="10"
+                      inputmode="numeric"
+                      required
+                    />
+
+                    <div class="field-hint">
+                      Enter your 10-digit mobile number.
+                    </div>
+                  </div>
+
+                  <!-- EMAIL -->
+
+                  <div class="form-group">
+                    <label for="email" class="form-label">
+                      Email Address <span class="required">*</span>
+                    </label>
+
+                    <input
+                      type="email"
+                      class="form-control"
+                      id="email"
+                      name="email"
+                      placeholder="example@gmail.com"
+                      autocomplete="email"
+                      required
+                    />
+                  </div>
+
+                  <!-- CITY -->
+
+                  <div class="form-group">
+                    <label for="city" class="form-label">
+                      City <span class="required">*</span>
+                    </label>
+
+                    <input
+                      type="text"
+                      class="form-control"
+                      id="city"
+                      name="city"
+                      placeholder="Enter your city"
+                      autocomplete="address-level2"
+                      required
+                    />
+                  </div>
+
+                  <!-- AREA OF INTEREST -->
+
+                  <div class="form-group">
+                    <label for="interest" class="form-label">
+                      Area of Interest <span class="required">*</span>
+                    </label>
+
+                    <select
+                      class="form-select"
+                      id="interest"
+                      name="interest"
+                      required
+                    >
+                      <option value="" selected disabled>
+                        Select your area of interest
+                      </option>
+
+                      <option value="Education">Education</option>
+
+                      <option value="Environment">Environment</option>
+
+                      <option value="Animal Welfare">Animal Welfare</option>
+
+                      <option value="Women Empowerment">
+                        Women Empowerment
+                      </option>
+
+                      <option value="Food and Clothing Distribution">
+                        Food & Clothing Distribution
+                      </option>
+
+                      <option value="Skill Development">
+                        Skill Development
+                      </option>
+
+                      <option value="Other">Other</option>
+                    </select>
+
+                    <div class="field-hint">
+                      Choose the social cause you would like to contribute
+                      towards.
+                    </div>
+                  </div>
+
+                  <!-- MESSAGE -->
+
+                  <div class="form-group">
+                    <label for="message" class="form-label">
+                      Message
+                      <span style="color: #89938d; font-weight: 400">
+                        (Optional)
+                      </span>
+                    </label>
+
+                    <textarea
+                      class="form-control"
+                      id="message"
+                      name="message"
+                      placeholder="Tell us about yourself, your skills or why you want to volunteer..."
+                      rows="4"
+                    ></textarea>
+                  </div>
+
+                  <!-- SUBMIT -->
+
+                  <button type="submit" class="submit-btn">
+                    Submit Application
+
+                    <i class="bi bi-arrow-right ms-2"></i>
+                  </button>
+
+                  <p class="privacy-note">
+                    <i class="bi bi-shield-check"></i>
+                    Your information will be used for volunteer application
+                    purposes.
+                  </p>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <h5>InAmigos Foundation</h5>
+
+            <p>
+              Uniting Minds for Change.<br />
+              A Section 8 registered non-profit working towards education,
+              animal welfare, environment, women empowerment and social
+              development.
+            </p>
+          </div>
+
+          <div class="col-md-3">
+            <h5>Contact Us</h5>
+
+            <p>
+              <i class="bi bi-telephone"></i>
+              +91 626 730 9902
+            </p>
+
+            <p>
+              <i class="bi bi-envelope"></i>
+              inamigosfoundation@gmail.com
+            </p>
+          </div>
+
+          <div class="col-md-3">
+            <h5>Useful Links</h5>
+
+            <p><a href="/">Home</a></p>
+            <p><a href="/internships">Internships</a></p>
+            <p><a href="/volunteer">Volunteer</a></p>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          © 2026 InAmigos Foundation. All Rights Reserved.
+        </div>
+      </div>
+    </footer>
+
+    <!-- BOOTSTRAP JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- FORM VALIDATION -->
+
+    <script>
+      document
+        .getElementById("volunteerForm")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          if (!this.checkValidity()) {
+            this.reportValidity();
+            return;
+          }
+
+          alert(
+            "Your form is valid! Connect the form to the volunteer application backend to submit it.",
+          );
+        });
+    </script>
+  </body>
+</html>
